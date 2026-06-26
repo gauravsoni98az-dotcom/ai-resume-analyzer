@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const api = axios.create({
-  baseURL: '/api',
+  baseURL: 'https://ai-resume-analyzer-server-kr3h.onrender.com/api',
   timeout: 60000, // 60s for AI analysis
 });
 
